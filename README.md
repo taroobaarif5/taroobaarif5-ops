@@ -78,6 +78,14 @@ class Tarooba:
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
 
+## 🚀 Featured Project
+
+### 📚 Syllabus Sniper
+**Hackathon Project | Iterate '26 – ACM SHU Student Chapter**
+
+A project showcased during Iterate '26 Hackathon, focused on making syllabus-related tasks easier.
+
+🔗 [Live Demo](https://syllabus-sniper-hackathon.vercel.app/dashboard)
 ---
 
 ## 🎯 What I'm Focused On
