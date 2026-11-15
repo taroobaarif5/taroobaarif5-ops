@@ -1,141 +1,100 @@
-<!-- Banner -->
+ <!-- Header Banner -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:7b2ff7&height=200&section=header&text=Tarooba%20Arif%20Ali&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20Student%20%7C%20Aspiring%20AI%20Engineer%20%7C%20Builder&descAlignY=58&descSize=18" alt="banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:7b2ff7&height=190&section=header&text=Tarooba%20Arif%20Ali&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Aspiring%20AI%20Engineer&descAlignY=60&descSize=16" width="100%" alt="Profile Banner"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Tarooba;BS+Computer+Science+%40+SHU+'29;Aspiring+AI+Engineer+%F0%9F%A4%96;Python+%26+C%2B%2B+Enthusiast;Always+Curious.+Always+Learning.+Always+Building." alt="Typing SVG" />
+<a href="https://www.linkedin.com/in/tarooba-arifali-50b579346">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:taroobaarif5@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tarooba-arifali-50b579346)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:taroobaarif5@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=taroobaarif5-ops&style=for-the-badge&color=7b2ff7&label=PROFILE+VIEWS)
-
 </div>
-
----
 
 ## 👩‍💻 About Me
 
-```python
-class Tarooba:
-    def __init__(self):
-        self.name       = "Tarooba Arif Ali"
-        self.education  = "BS Computer Science @ Salim Habib University (2025 – 2029)"
-        self.location   = "Karachi, Pakistan 🇵🇰"
-        self.focus      = ["Artificial Intelligence", "Software Development", "Full-Stack Development"]
-        self.languages  = ["Python", "C++", "Java", "JavaScript"]
-        self.learning   = ["Data Structures & Algorithms", "REST APIs", "React", "Agile Methodologies"]
-        self.motto      = "Always curious. Always learning. Always building."
+Hi! I'm **Tarooba Arif Ali**, a Computer Science undergraduate at **Salim Habib University (Class of 2029)**.
 
-    def currently_doing(self):
-        return "Turning ideas into working projects, one commit at a time 🚀"
-```
+- 🎓 Currently pursuing BS Computer Science.
+- 🤖 Aspiring AI Engineer interested in Artificial Intelligence.
+- 💻 Interested in Full-Stack Development and Software Engineering.
+- 🧠 Learning Data Structures, Algorithms and problem-solving.
+- 🚀 Enjoy building projects and exploring new technologies.
+- 🤝 Open to internships, collaborations and learning opportunities.
 
-- 🎓 Computer Science undergraduate at **Salim Habib University** (Class of 2029)
-- 🤖 Aspiring **AI Engineer**, passionate about building intelligent, practical solutions
-- 🌐 Exploring **Full-Stack Development** with React, Node.js and REST APIs
-- 🧠 Strengthening my foundations in **OOP**, **Data Structures & Algorithms** and problem-solving
-- 🤝 Open to **collaborations**, **internships** and meaningful open-source projects
+## 🛠️ Technical Skills
 
----
+**Programming Languages**
 
-## 🛠️ Tech Stack
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-### 🧱 Core Foundations
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+**Frontend Development**
 
-### 🚀 Exploring & Expanding
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### 🗄️ Databases & Backend Services
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+**Backend & Databases**
 
-### ☁️ Cloud, Deployment & Tools
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-## 🚀 Featured Project
+**Core Concepts**
+
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms (DSA)
+- Model-View-Controller (MVC)
+- REST APIs
+
+**AI & Development Tools**
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Grok](https://img.shields.io/badge/Grok-000000?style=for-the-badge)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+Google Antigravity • Lovable • Prompt Engineering
+
+## 🚀 Featured Projects
 
 ### 📚 Syllabus Sniper
-**Hackathon Project | Iterate '26 – ACM SHU Student Chapter**
+**Iterate '26 Hackathon | ACM SHU Student Chapter**
 
-A project showcased during Iterate '26 Hackathon, focused on making syllabus-related tasks easier.
+A team project presented at the Iterate '26 Hackathon.
 
-🔗 [Live Demo](https://syllabus-sniper-hackathon.vercel.app/dashboard)
----
+🔗 [Explore Live Project](https://syllabus-sniper-hackathon.vercel.app/dashboard)
 
-## 🎯 What I'm Focused On
+## 🎯 Currently Focused On
 
-| 🔭 Learning | 🌱 Building | 🎯 Goal |
-|:---|:---|:---|
-| Data Structures & Algorithms | Practical projects that turn concepts into working solutions | Become an AI Engineer |
-| Object-Oriented Programming | Full-stack web apps | Gain real-world experience |
-| REST APIs & Agile | Python & C++ programs | Contribute to meaningful projects |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.shion.dev/api?username=taroobaarif5-ops&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats"/>
-<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=taroobaarif5-ops&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=taroobaarif5-ops&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=taroobaarif5-ops&theme=tokyo-night&hide_border=true&area=true)](https://github.com/taroobaarif5-ops)
-
-</div>
-
----
+- Strengthening programming and problem-solving skills.
+- Exploring AI and intelligent applications.
+- Improving Full-Stack Development knowledge.
+- Building practical projects and gaining real-world experience.
 
 ## 🤝 Let's Connect
 
-I'm always happy to connect with like-minded people, collaborate on projects, and learn from others in the community.
+I'm always interested in connecting with developers, learning new technologies and exploring opportunities to grow.
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tarooba-arifali-50b579346)
-[![Email](https://img.shields.io/badge/Send_me-an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:taroobaarif5@gmail.com)
+<a href="https://www.linkedin.com/in/tarooba-arifali-50b579346">LinkedIn</a> •
+<a href="mailto:taroobaarif5@gmail.com">Email</a> •
+<a href="https://github.com/taroobaarif5-ops">GitHub</a>
 
-<br/>
+<br/><br/>
 
-*⭐ If you like what you see, drop a star on my repos, it keeps me motivated!*
+*Always Curious. Always Learning. Always Building.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,50:2c5364,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,50:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="Footer"/>
 
 </div>
