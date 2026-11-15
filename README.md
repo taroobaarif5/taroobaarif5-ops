@@ -65,15 +65,6 @@ Hi! I'm **Tarooba Arif Ali**, a Computer Science undergraduate at **Salim Habib 
 
 Google Antigravity • Lovable • Prompt Engineering
 
-## 🚀 Featured Projects
-
-### 📚 Syllabus Sniper
-**Iterate '26 Hackathon | ACM SHU Student Chapter**
-
-A team project presented at the Iterate '26 Hackathon.
-
-🔗 [Explore Live Project](https://syllabus-sniper-hackathon.vercel.app/dashboard)
-
 ## 🎯 Currently Focused On
 
 - Strengthening programming and problem-solving skills.
