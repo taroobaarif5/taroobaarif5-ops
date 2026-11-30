@@ -123,12 +123,11 @@ An intelligent plant care application designed to identify plants, analyze plant
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=taroobaarif5&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph"/>
-
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=taroobaarif5&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Contribution Activity Graph"/>
 </div>
 
 ---
@@ -136,9 +135,11 @@ An intelligent plant care application designed to identify plants, analyze plant
 ## 🐍 Contribution Snake
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/taroobaarif5/taroobaarif5/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taroobaarif5/taroobaarif5/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taroobaarif5/taroobaarif5/output/github-contribution-grid-snake.svg"/>
+    <img width="100%" src="https://raw.githubusercontent.com/taroobaarif5/taroobaarif5/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+  </picture>
 </div>
 
 ---
