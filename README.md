@@ -1,91 +1,172 @@
- <!-- Header Banner -->
+
+<!-- ================= HEADER ================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:7b2ff7&height=190&section=header&text=Tarooba%20Arif%20Ali&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Aspiring%20AI%20Engineer&descAlignY=60&descSize=16" width="100%" alt="Profile Banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:243B64,100:7047C7&height=220&section=header&text=TAROOBA%20ARIF%20ALI&fontSize=48&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=AI%20%26%20Software%20Developer%20%7C%20Computer%20Science%20Student&descSize=16&descAlignY=58" />
 
 <a href="https://www.linkedin.com/in/tarooba-arifali-50b579346">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:taroobaarif5@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+<a href="https://github.com/taroobaarif5-ops">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8B9CF6&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Tarooba+Arif+Ali;Aspiring+AI+Engineer;Full+Stack+Development+Enthusiast;Turning+Ideas+Into+Code" alt="Typing Animation"/>
 
 </div>
 
-## 👩‍💻 About Me
+---
 
-Hi! I'm **Tarooba Arif Ali**, a Computer Science undergraduate at **Salim Habib University (Class of 2029)**.
+<!-- ================= ABOUT ================= -->
 
-- 🎓 Currently pursuing BS Computer Science.
-- 🤖 Aspiring AI Engineer interested in Artificial Intelligence.
-- 💻 Interested in Full-Stack Development and Software Engineering.
-- 🧠 Learning Data Structures, Algorithms and problem-solving.
-- 🚀 Enjoy building projects and exploring new technologies.
-- 🤝 Open to internships, collaborations and learning opportunities.
+## About Me
 
-## 🛠️ Technical Skills
+I'm **Tarooba Arif Ali**, a Computer Science undergraduate at **Salim Habib University**, currently pursuing my BS in Computer Science (Expected Graduation: 2029).
 
-**Programming Languages**
+I'm passionate about building software, exploring Artificial Intelligence and developing practical solutions through technology.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+- Computer Science Undergraduate
+- Aspiring AI Engineer
+- Interested in Full-Stack Development
+- Learning Data Structures & Algorithms
+- Exploring AI-powered applications
+- Open to internships, collaborations and learning opportunities
 
-**Frontend Development**
+---
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<!-- ================= TECH STACK ================= -->
 
-**Backend & Databases**
+## Technical Skills
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+### Programming Languages
 
-**Core Concepts**
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,javascript,typescript" />
+</p>
+
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+</p>
+
+### Backend & Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,postgres,sqlite" />
+</p>
+
+### AI & Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Grok-000000?style=flat-square"/>
+<img src="https://img.shields.io/badge/Cursor-000000?style=flat-square"/>
+<img src="https://img.shields.io/badge/Antigravity-5B6EE1?style=flat-square"/>
+<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot"/>
+<img src="https://img.shields.io/badge/Lovable-FF4F81?style=flat-square"/>
+</p>
+
+### Core Concepts
 
 - Object-Oriented Programming (OOP)
 - Data Structures & Algorithms (DSA)
 - Model-View-Controller (MVC)
-- REST APIs
+- REST API Development
+- Prompt Engineering
 
-**AI & Development Tools**
+---
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Grok](https://img.shields.io/badge/Grok-000000?style=for-the-badge)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<!-- ================= PROJECTS ================= -->
 
-Google Antigravity • Lovable • Prompt Engineering
-
-## 🎯 Currently Focused On
-
-- Strengthening programming and problem-solving skills.
-- Exploring AI and intelligent applications.
-- Improving Full-Stack Development knowledge.
-- Building practical projects and gaining real-world experience.
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, learning new technologies and exploring opportunities to grow.
+## Featured Projects
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/tarooba-arifali-50b579346">LinkedIn</a> •
-<a href="mailto:taroobaarif5@gmail.com">Email</a> •
-<a href="https://github.com/taroobaarif5-ops">GitHub</a>
+<a href="https://github.com/taroobaarif5-ops/PlantCare">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=taroobaarif5-ops&repo=PlantCare&theme=tokyonight&hide_border=true"/>
+</a>
+
+<a href="https://github.com/taroobaarif5-ops">
+<img src="https://github-readme-stats.vercel.app/api?username=taroobaarif5-ops&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+</a>
+
+</div>
+
+---
+
+<!-- ================= FOCUS ================= -->
+
+## Currently Focused On
+
+- Artificial Intelligence & Machine Learning
+- AI Engineering
+- Full-Stack Application Development
+- Problem Solving
+- Building practical software projects
+
+---
+
+<!-- ================= GITHUB STATS ================= -->
+
+## GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=taroobaarif5-ops&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=taroobaarif5-ops&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
-*Always Curious. Always Learning. Always Building.*
+<img width="70%" src="https://streak-stats.demolab.com?user=taroobaarif5-ops&theme=tokyonight&hide_border=true" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,50:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="Footer"/>
+</div>
+
+---
+
+<!-- ================= CONTRIBUTIONS ================= -->
+
+## Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=taroobaarif5-ops&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+</div>
+
+---
+
+<!-- ================= CONTACT ================= -->
+
+## Let's Connect
+
+<div align="center">
+
+I'm always happy to connect with developers, explore new technologies and collaborate on interesting ideas.
+
+<a href="https://www.linkedin.com/in/tarooba-arifali-50b579346">
+<img src="https://img.shields.io/badge/LinkedIn-Tarooba_Arif_Ali-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:taroobaarif5@gmail.com">
+<img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+<br/><br/>
+
+**Always Curious. Always Learning. Always Building.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7047C7,50:243B64,100:0B1020&height=110&section=footer"/>
 
 </div>
