@@ -1,70 +1,61 @@
 
-<!-- ================= HEADER ================= -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:243B64,100:7047C7&height=220&section=header&text=TAROOBA%20ARIF%20ALI&fontSize=48&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=AI%20%26%20Software%20Developer%20%7C%20Computer%20Science%20Student&descSize=16&descAlignY=58" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10172A,50:263B68,100:7955C7&height=220&section=header&text=TAROOBA%20ARIF%20ALI&fontSize=48&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=COMPUTER%20SCIENCE%20%7C%20AI%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=15&descAlignY=58" alt="Tarooba Arif Ali"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=9B8CFF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Tarooba+Arif+Ali;Aspiring+AI+Engineer;Computer+Science+Undergraduate;Building+Ideas+Into+Software" alt="Typing introduction"/>
+
+<br/>
 
 <a href="https://www.linkedin.com/in/tarooba-arifali-50b579346">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 <a href="mailto:taroobaarif5@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="https://github.com/taroobaarif5-ops">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/taroobaarif5">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
 </a>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8B9CF6&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Tarooba+Arif+Ali;Aspiring+AI+Engineer;Full+Stack+Development+Enthusiast;Turning+Ideas+Into+Code" alt="Typing Animation"/>
 
 </div>
 
 ---
 
-<!-- ================= ABOUT ================= -->
+## 👩‍💻 About Me
 
-## About Me
+Hello! I'm **Tarooba Arif Ali**, a Computer Science undergraduate at **Salim Habib University**, with an expected graduation year of **2029**.
 
-I'm **Tarooba Arif Ali**, a Computer Science undergraduate at **Salim Habib University**, currently pursuing my BS in Computer Science (Expected Graduation: 2029).
+I'm passionate about Artificial Intelligence, software engineering and building applications that solve practical problems.
 
-I'm passionate about building software, exploring Artificial Intelligence and developing practical solutions through technology.
-
-- Computer Science Undergraduate
-- Aspiring AI Engineer
-- Interested in Full-Stack Development
-- Learning Data Structures & Algorithms
-- Exploring AI-powered applications
-- Open to internships, collaborations and learning opportunities
+- 🎓 BS Computer Science Undergraduate
+- 🤖 Aspiring AI Engineer
+- 💻 Interested in Full-Stack Development
+- 🧠 Learning Data Structures & Algorithms
+- 🚀 Exploring AI-powered applications
+- 🤝 Open to internships and collaborations
 
 ---
 
-<!-- ================= TECH STACK ================= -->
-
-## Technical Skills
+## 🛠️ Technology Stack
 
 ### Programming Languages
-
 <p>
-<img src="https://skillicons.dev/icons?i=java,python,javascript,typescript" />
+<img src="https://skillicons.dev/icons?i=java,python,javascript,typescript" alt="Programming Languages"/>
 </p>
 
 ### Frontend Development
-
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" alt="Frontend Technologies"/>
 </p>
 
 ### Backend & Databases
-
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,postgres,sqlite" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,postgres,sqlite" alt="Backend Technologies"/>
 </p>
 
-### AI & Development Tools
-
+### AI & Developer Tools
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Developer Tools"/>
 </p>
 
 <p>
@@ -78,7 +69,6 @@ I'm passionate about building software, exploring Artificial Intelligence and de
 </p>
 
 ### Core Concepts
-
 - Object-Oriented Programming (OOP)
 - Data Structures & Algorithms (DSA)
 - Model-View-Controller (MVC)
@@ -87,73 +77,77 @@ I'm passionate about building software, exploring Artificial Intelligence and de
 
 ---
 
-<!-- ================= PROJECTS ================= -->
-
-## Featured Projects
+## 🚀 Featured Projects
 
 <div align="center">
 
-<a href="https://github.com/taroobaarif5-ops/PlantCare">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=taroobaarif5-ops&repo=PlantCare&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/taroobaarif5-ops">
-<img src="https://github-readme-stats.vercel.app/api?username=taroobaarif5-ops&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<a href="https://github.com/taroobaarif5/PlantCare">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=taroobaarif5&repo=PlantCare&theme=tokyonight&hide_border=true" alt="PlantCare Project"/>
 </a>
 
 </div>
 
+### 🌿 PlantCare — Smart Plant Scanner & Care Assistant
+
+An intelligent plant care application designed to identify plants, analyze plant health and provide practical care guidance.
+
+**Key areas:** Plant identification, health scanning, bilingual care guidance, plant management and growth tracking.
+
+[Explore PlantCare Repository](https://github.com/taroobaarif5/PlantCare)
+
 ---
 
-<!-- ================= FOCUS ================= -->
-
-## Currently Focused On
+## 🎯 Current Focus
 
 - Artificial Intelligence & Machine Learning
 - AI Engineering
 - Full-Stack Application Development
-- Problem Solving
+- Data Structures & Problem Solving
 - Building practical software projects
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
-
-## GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=taroobaarif5-ops&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=taroobaarif5&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=taroobaarif5-ops&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=taroobaarif5&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=taroobaarif5-ops&theme=tokyonight&hide_border=true" />
+<img width="65%" src="https://streak-stats.demolab.com?user=taroobaarif5&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-<!-- ================= CONTRIBUTIONS ================= -->
-
-## Contribution Activity
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=taroobaarif5-ops&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=taroobaarif5&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph"/>
 
 </div>
 
 ---
 
-<!-- ================= CONTACT ================= -->
-
-## Let's Connect
+## 🐍 Contribution Snake
 
 <div align="center">
 
-I'm always happy to connect with developers, explore new technologies and collaborate on interesting ideas.
+<img src="https://raw.githubusercontent.com/taroobaarif5/taroobaarif5/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, exploring technologies and collaborating on meaningful projects.
+
+<div align="center">
 
 <a href="https://www.linkedin.com/in/tarooba-arifali-50b579346">
 <img src="https://img.shields.io/badge/LinkedIn-Tarooba_Arif_Ali-0A66C2?style=for-the-badge&logo=linkedin"/>
@@ -167,6 +161,6 @@ I'm always happy to connect with developers, explore new technologies and collab
 
 **Always Curious. Always Learning. Always Building.**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7047C7,50:243B64,100:0B1020&height=110&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7955C7,50:263B68,100:10172A&height=120&section=footer" alt="Footer"/>
 
 </div>
