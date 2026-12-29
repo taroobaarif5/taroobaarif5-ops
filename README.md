@@ -77,23 +77,23 @@ I'm passionate about Artificial Intelligence, software engineering and building 
 
 ---
 
+
 ## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/taroobaarif5/PlantCare">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=taroobaarif5&repo=PlantCare&theme=tokyonight&hide_border=true" alt="PlantCare Project"/>
-</a>
-
-</div>
 
 ### 🌿 PlantCare — Smart Plant Scanner & Care Assistant
 
-An intelligent plant care application designed to identify plants, analyze plant health and provide practical care guidance.
+An AI-powered mobile application that helps users identify plants, detect plant diseases, and receive personalized care recommendations.
 
-**Key areas:** Plant identification, health scanning, bilingual care guidance, plant management and growth tracking.
+**Features**
+- AI-based plant identification
+- Plant disease detection
+- English and Urdu care recommendations
+- Watering, sunlight and treatment guidance
+- Plant management and history
 
-[Explore PlantCare Repository](https://github.com/taroobaarif5/PlantCare)
+**Tech Stack:** React Native, Python, AI/ML
+
+[View PlantCare Project →](https://github.com/taroobaarif5/PlantCare)
 
 ---
 
@@ -109,17 +109,18 @@ An intelligent plant care application designed to identify plants, analyze plant
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+| Metric | Details |
+|---|---|
+| GitHub Username | [@taroobaarif5](https://github.com/taroobaarif5) |
+| Public Projects | Explore my repositories |
+| Main Interests | AI, Software Development, Web Development |
+| Languages | Java, Python, JavaScript, TypeScript |
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=taroobaarif5&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+### 💻 Explore My Work
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=taroobaarif5&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
-
-<br/><br/>
-
-<img width="65%" src="https://streak-stats.demolab.com?user=taroobaarif5&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</div>
+- [All Repositories](https://github.com/taroobaarif5?tab=repositories)
+- [PlantCare Project](https://github.com/taroobaarif5/PlantCare)
+- [GitHub Profile](https://github.com/taroobaarif5)
 
 ---
 
